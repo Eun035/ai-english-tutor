@@ -1,0 +1,7 @@
+{
+  "name": "AI English Tutor",
+  "description": "An interactive English learning assistant with voice capabilities, correction feedback, and topic selection.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
